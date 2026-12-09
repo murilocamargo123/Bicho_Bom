@@ -1,0 +1,104 @@
+body {
+    font-family: "Montserrat Arabic", sans-serif;
+    background: #006696;
+    color: #1800ad;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+    border: #00959a 5px solid;
+    border-radius: 20px;
+    text-align: center;
+    background: #86d8ff;
+}
+
+h1, h2 {
+    color: #ff993b;
+}
+
+.subtitulo, .rodape {
+    color: #aaa;
+}
+
+.formulario {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}   
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+input, select {
+    background: #fdfdfd;
+    color: rgb(0, 0, 0);
+    border-radius: 20px;
+    border: 2px solid #00959a;
+}
+
+button {
+    margin-top: 20px;
+    background: #00959a;
+    color: #fdfdfd;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #20d96d;
+}
+
+/* Tabela styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 10px 5px;
+    border-bottom: 1px solid #444;
+    text-align: left;
+}
+
+th {
+    color: #39ff88;
+}
+
+.botao {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+    background: #39ff88;
+    color: #10121a;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    background: #fdfdfd;
+    color: rgb(0, 0, 0);
+    border-radius: 20px;
+    border: 2px solid #00959a;
+}
